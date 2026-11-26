@@ -1,3 +1,11 @@
+<!-- unleashedapi -->
+<p align="center">
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=kickchat.py">
+    <img src="https://raw.githubusercontent.com/StonedModder/unleashedapi/main/assets/banner.png" alt="UnleashedAPI — uncensored OpenAI-compatible AI API. Free to start." width="100%">
+  </a><br>
+  Drop-in OpenAI-compatible endpoint. <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=kickchat.py"><strong>UnleashedAPI</strong></a> — uncensored models, free to start.
+</p>
+
 # kickchat.py
 
 This module provides a robust Python API and CLI for reading and parsing chat messages from the [kicktools.app Fusion Chat overlay](https://kicktools.app/fusion_chat) for [kick.com](https://kick.com) streams. It uses Selenium to automate browser interaction and extract chat data in real time.
